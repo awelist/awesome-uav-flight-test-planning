@@ -2,12 +2,11 @@ doc "Awesome UAV Flight Test Planning" {
   badges []
   | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
-  toc = auto
-
   | > A curated list of resources, frameworks, checklists, and methodologies for Unmanned Aerial Vehicle (UAV) flight test planning.
   |
   | UAV Flight Test Planning is critical for ensuring safety, reliability, and regulatory compliance in unmanned aircraft system (UAS) operations. This list is intended for aerospace engineers, drone developers, researchers, and hobbyists involved in planning and executing UAV flight tests.
 
+toc = auto
   section "Guidelines & Standards" {
     | - [ASTM F3266 - Standard Guide for Flight Test of Unmanned Aircraft Systems](https://www.astm.org/f3266-18.html) — Industry guide covering the planning and execution of UAS flight testing.
     | - [ICAO Manual on Remotely Piloted Aircraft Systems (RPAS)](https://store.icao.int/en/manual-on-remotely-piloted-aircraft-systems-rpas-doc-10019) — International guidance covering RPAS airworthiness, operations, command and control, detect and avoid, and safety management.
