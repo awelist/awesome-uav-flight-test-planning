@@ -64,6 +64,8 @@ UAV Flight Test Planning is critical for ensuring safety, reliability, and regul
 - [Transport Canada Flight Reviewer’s Guide for RPAS](https://tc.canada.ca/en/aviation/publications/flight-reviewer-s-guide-pilots-remotely-piloted-aircraft-systems) — Includes practical criteria for site surveys, pre-flight planning, inspections, emergency procedures, and operational preparation.
 - [UAV Coach Quadcopter Guide](https://uavcoach.com/how-to-fly-a-quadcopter-guide/) — Introductory resource covering pre-flight preparation and basic UAV operations.
 - [DIY Drones](https://diydrones.com/) — Community resource containing UAV operational discussions, procedures, and historical checklist material.
+- [paramc](https://github.com/mealadev/paramc) — Declarative UAV parameter compiler and CI validator for checking ArduPilot and PX4 bounds before flight tests.
+- [fencec](https://github.com/mealadev/fencec) — Compiler for clipping GeoJSON no-fly zones into MAVLink geofences and onboard Lua scripts for test-range containment.
 
 ## Simulation & Test Preparation
 
@@ -78,12 +80,14 @@ UAV Flight Test Planning is critical for ensuring safety, reliability, and regul
 - [Mission Planner](https://ardupilot.org/planner/) — Ground control station for planning, configuring, monitoring, and analyzing ArduPilot-based UAV operations.
 - [MAVProxy](https://ardupilot.org/mavproxy/) — Command-line ground control station and developer tool for MAVLink-based UAV systems.
 - [MAVLink](https://mavlink.io/) — Lightweight messaging protocol widely used for communication between UAVs, ground stations, and onboard components.
+- [FlightLang](https://github.com/flightlang/flightlang) — Declarative UAV mission DSL supporting preflight checks, unit-checked parameters, and repeatable test plans.
 
 ## Test Instrumentation & Data Collection
 
 - [PX4 Flight Logging](https://docs.px4.io/main/en/dev_log/logging.html) — Documentation for configuring and collecting PX4 flight logs.
 - [ArduPilot DataFlash Logs](https://ardupilot.org/copter/docs/common-downloading-and-analyzing-data-logs-in-mission-planner.html) — Guidance for downloading and analyzing detailed flight-controller logs.
 - [MAVLink Telemetry](https://mavlink.io/en/services/) — MAVLink services useful for telemetry, mission management, parameters, commands, and other test data.
+- [uloghaul](https://github.com/mealadev/uloghaul) — Automated MAVLink FTP flight log downloader for PX4 and ArduPilot test sorties.
 
 ## Post-Flight Analysis
 
@@ -91,6 +95,8 @@ UAV Flight Test Planning is critical for ensuring safety, reliability, and regul
 - [PX4 Flight Review Log Analysis Guide](https://docs.px4.io/main/en/log/flight_review) — Guidance for interpreting PX4 Flight Review plots and identifying potential vehicle or control-system issues.
 - [ArduPilot Log Analysis](https://ardupilot.org/copter/docs/common-downloading-and-analyzing-data-logs-in-mission-planner.html) — Documentation for examining flight logs using Mission Planner.
 - [PlotJuggler](https://github.com/facontidavide/PlotJuggler) — Time-series visualization tool useful for inspecting telemetry and flight-test datasets.
+- [flightcheck](https://github.com/mealadev/flightcheck) — Automated post-flight diagnostics for FFT vibration spikes, EKF innovations, compass-throttle correlation, and voltage sag.
+- [Meala](https://github.com/mealadev/meala) — Cross-stack flight log database and telemetry normalizer for comparing multi-sortie test data.
 
 ## Regulatory Resources
 
@@ -135,6 +141,9 @@ UAV Flight Test Planning is critical for ensuring safety, reliability, and regul
 - [Awesome Aerospace Engineering](https://github.com/awelist/awesome-aerospace-engineering)
 - [Awesome Drone Engineers](https://github.com/awelist/awesome-drone-engineers)
 - [Awesome Robotics](https://github.com/awelist/awesome-robotics)
+- [Awesome Flight Log Analysis](https://github.com/awelist/awesome-flight-log-analysis)
+- [Awesome UAV Root Cause Analysis](https://github.com/awelist/awesome-uav-root-cause-analysis)
+- [Awesome UAV Autonomy](https://github.com/awelist/awesome-uav-autonomy)
 
 ## Contribute
 
